@@ -1,0 +1,6 @@
+.art img{height:auto}
+.study-mode .panel{background-image:none;background-color:#fff8e7}
+.study-mode .panel{position:fixed}
+.study-cat{position:absolute;right:3%;bottom:3%;width:min(45vw,480px);height:auto;mix-blend-mode:multiply;pointer-events:none}
+.challenge-cat{display:block;width:180px;max-width:55%;height:auto;margin:-14px auto -12px;mix-blend-mode:multiply}
+@media(max-width:650px){.study-cat{width:min(62vw,260px);right:0;bottom:0;opacity:.75}.study-mode #running,.study-mode .panel-head,.study-mode .hint{position:relative;z-index:1}.study-mode .panel{background-image:none}.challenge-cat{width:140px}}
